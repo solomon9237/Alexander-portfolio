@@ -101,6 +101,13 @@ export interface SkillGroup {
   skills: { name: string; note?: string }[];
 }
 
+/**
+ * Your own rating for each skill, 0 to 100. A skill shows a percentage and a
+ * loading bar once it is listed here, using exactly the same name as below.
+ * Example:  Java: 95, "Git and GitHub": 80,
+ */
+export const skillLevels: Record<string, number> = {};
+
 const list = (...names: string[]) => names.map((name) => ({ name }));
 
 export const skillGroups: SkillGroup[] = [
