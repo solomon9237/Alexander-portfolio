@@ -131,7 +131,7 @@ async function buildSite() {
   await writeFile(path.join(dist, cssName), css);
 
   delete require.cache[serverFile];
-  const { render, person, projects, socials } = require(serverFile);
+  const { render, person, projects, socials, web3formsKey } = require(serverFile);
   const common = { css: cssName, js: jsName, person, socials };
   const pages = [
     {
@@ -159,7 +159,7 @@ async function buildSite() {
   await writeFile(path.join(dist, ".nojekyll"), "");
   await rm(temp, { recursive: true, force: true });
   console.log(`Built ${pages.length} pages in ${Math.round(performance.now() - started)} ms. JS ${Math.round(jsText.length / 1024)} KB, CSS ${Math.round(css.length / 1024)} KB.`);
-  console.log(formKey ? "Contact form: email service connected." : "Contact form: no WEB3FORMS_ACCESS_KEY, using WhatsApp.");
+  console.log(web3formsKey ? "Contact form: email service connected." : "Contact form: no access key, using WhatsApp.");
 }
 
 const mime = { ".html": "text/html; charset=utf-8", ".css": "text/css", ".js": "text/javascript", ".svg": "image/svg+xml", ".webp": "image/webp", ".jpg": "image/jpeg", ".png": "image/png", ".woff2": "font/woff2", ".pdf": "application/pdf", ".xml": "application/xml", ".txt": "text/plain" };

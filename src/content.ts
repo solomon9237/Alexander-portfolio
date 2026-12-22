@@ -60,6 +60,12 @@ export const socials = [
   { id: "whatsapp", label: "WhatsApp", href: "https://wa.me/2348067854147" },
 ] as const;
 
+/**
+ * Web3Forms access key for the contact form. It only lets the form send to your inbox
+ * and is meant to be public. Leave it as "" to use WhatsApp instead.
+ */
+export const contactFormKey = "d9e3a187-e307-461e-a650-c1d537d76445";
+
 /** Used when the email service is not connected. Digits only, with country code. */
 export const whatsappNumber = "2348067854147";
 

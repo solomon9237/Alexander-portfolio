@@ -1,10 +1,12 @@
+import { contactFormKey } from "../content";
+
 /** Values filled in by scripts/build.mjs. */
 declare const __PUBLIC_FILES__: string[];
 declare const __WEB3FORMS_KEY__: string;
 
 const files = new Set(__PUBLIC_FILES__);
 
-export const web3formsKey = __WEB3FORMS_KEY__;
+export const web3formsKey = __WEB3FORMS_KEY__ || contactFormKey;
 
 export const hasFile = (path: string) => files.has(path);
 

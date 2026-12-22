@@ -12,15 +12,11 @@ You can do all of this from a phone.
 
 The site appears at `https://solomon9237.github.io/Alexander-portfolio/`. After that, every commit to `main` updates it.
 
-## Receive messages by email
+## Contact form
 
-Until this is set up, the contact form prepares the message and hands it to WhatsApp.
+Messages are emailed through [Web3Forms](https://web3forms.com) using `contactFormKey` in `src/content.ts`. To use a different inbox, create a new key there and replace it. If the key is empty, the form hands the message to WhatsApp instead.
 
-1. Get a free access key at [web3forms.com](https://web3forms.com) with your email address.
-2. In **Settings > Secrets and variables > Actions > Variables**, add `WEB3FORMS_ACCESS_KEY` with that key.
-3. Run the **Build and deploy** workflow again, then send yourself a test message.
-
-This key is meant to be used in the browser. Never put any other secret in a variable that the site reads.
+This key is meant to be public. Never put any other secret in this repository.
 
 ## Change the content
 
