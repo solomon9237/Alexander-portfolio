@@ -27,7 +27,7 @@ const icons: Record<string, [IconType, string?]> = {
   "API integration": [LuPlug],
   "Database concepts": [LuDatabase],
   "Cybersecurity fundamentals": [LuShield],
-  "Introduction to Cyber Security": [LuBookOpenCheck],
+  "Introduction to Cybersecurity": [LuBookOpenCheck],
   "Fraud detection concepts": [LuScanSearch],
   "Phishing detection": [LuFishOff],
   "Web security awareness": [LuGlobeLock],

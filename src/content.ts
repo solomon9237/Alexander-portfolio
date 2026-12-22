@@ -137,7 +137,7 @@ export const skillGroups: SkillGroup[] = [
   {
     id: "security",
     title: "Cybersecurity",
-    skills: list("Cybersecurity fundamentals", "Introduction to Cyber Security", "Fraud detection concepts", "Phishing detection", "Web security awareness", "Digital security", "Network security fundamentals"),
+    skills: list("Cybersecurity fundamentals", "Introduction to Cybersecurity", "Fraud detection concepts", "Phishing detection", "Web security awareness", "Digital security", "Network security fundamentals"),
   },
   {
     id: "network",
@@ -281,12 +281,30 @@ export const education = {
   ],
 };
 
-export const certifications = [
+export interface Certification {
+  /** The certificate picture is public/certificates/<id>.webp, .jpg or .png. */
+  id: string;
+  title: string;
+  issuer: string;
+  text: string;
+  /** Completion date, only as printed on the certificate. */
+  date?: string;
+}
+
+export const certifications: Certification[] = [
+  {
+    id: "networking-basics",
+    title: "Networking Basics",
+    issuer: "Cisco Networking Academy",
+    text: "How devices connect and communicate across a network.",
+    date: "1 July 2026",
+  },
   {
     id: "cyber-security",
-    title: "Introduction to Cyber Security",
+    title: "Introduction to Cybersecurity",
     issuer: "Cisco Networking Academy",
     text: "Core ideas behind protecting people, devices and networks online.",
+    date: "6 June 2026",
   },
   {
     id: "modern-ai",
