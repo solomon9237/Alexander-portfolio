@@ -106,7 +106,21 @@ export interface SkillGroup {
  * loading bar once it is listed here, using exactly the same name as below.
  * Example:  Java: 95, "Git and GitHub": 80,
  */
-export const skillLevels: Record<string, number> = {};
+export const skillLevels: Record<string, number> = {
+  "Python": 65,
+  "Java": 70,
+  "HTML5": 98,
+  "CSS3": 97,
+  "JavaScript": 92,
+  "Responsive web development": 98,
+  "Frontend development": 85,
+  "Backend development": 45,
+  "Application development": 55,
+  "Git and GitHub": 75,
+  "Visual Studio Code": 85,
+  "API integration": 75,
+  "Database concepts": 65,
+};
 
 const list = (...names: string[]) => names.map((name) => ({ name }));
 
