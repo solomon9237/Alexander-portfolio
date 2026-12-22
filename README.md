@@ -1,4 +1,4 @@
-# ASU.TECH portfolio
+# Alexander Solomon portfolio
 
 Personal portfolio of Alexander Solomon Ushahemba. Built with React, TypeScript, Tailwind CSS and Lucide icons, and published as fast static pages.
 
