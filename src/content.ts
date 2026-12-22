@@ -293,6 +293,13 @@ export interface Certification {
 
 export const certifications: Certification[] = [
   {
+    id: "modern-ai",
+    title: "Introduction to Modern AI",
+    issuer: "Cisco Networking Academy",
+    text: "How today’s AI works, and where it is useful in practice.",
+    date: "6 July 2026",
+  },
+  {
     id: "networking-basics",
     title: "Networking Basics",
     issuer: "Cisco Networking Academy",
@@ -305,12 +312,6 @@ export const certifications: Certification[] = [
     issuer: "Cisco Networking Academy",
     text: "Core ideas behind protecting people, devices and networks online.",
     date: "6 June 2026",
-  },
-  {
-    id: "modern-ai",
-    title: "Introduction to Modern AI",
-    issuer: "Cisco Networking Academy",
-    text: "How today’s AI works, and where it is useful in practice.",
   },
 ];
 
