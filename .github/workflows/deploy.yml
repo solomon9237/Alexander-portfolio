@@ -4,6 +4,12 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # While Settings > Pages > Source is "Deploy from a branch", GitHub also publishes the
+  # README as the site. This puts the portfolio back as soon as that finishes.
+  # Once Source is "GitHub Actions" it never triggers.
+  workflow_run:
+    workflows: ["pages build and deployment", "pages-build-deployment"]
+    types: [completed]
 
 permissions:
   contents: read
