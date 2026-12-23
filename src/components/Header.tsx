@@ -49,9 +49,8 @@ export function Header() {
   return (
     <header className={`site-header fixed inset-x-0 top-0 z-40 border-b border-line/60 ${open ? "bg-base" : "bg-base/75 backdrop-blur-xl"}`}>
       <div className="wrap flex h-16 items-center justify-between gap-6">
-        <a href={section("home")} onClick={() => setOpen(false)} className="flex items-center gap-3 font-display text-[19px] tracking-tight text-ink">
-          <Logo />
-          {person.shortName}
+        <a href={section("home")} onClick={() => setOpen(false)} aria-label={`${person.brand} home`} className="block shrink-0">
+          <Logo className="h-9 w-auto" />
         </a>
         <nav aria-label="Main" className="-mr-3.5 hidden nav:block">
           <ul className="flex">
