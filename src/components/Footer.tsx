@@ -54,7 +54,7 @@ export function Footer() {
           </ul>
         </nav>
         <p className="border-t border-line/60 pt-6 text-ink-soft md:col-span-2">
-          © <Year /> {person.shortName}. All rights reserved.
+          © <Year /> {person.brand} / All Rights Reserved
         </p>
       </div>
       <BackToTop />
