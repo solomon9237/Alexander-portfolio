@@ -53,6 +53,7 @@ export function App({ page, root }: PageProps) {
   const project = projects.find(({ slug }) => slug === page);
   return (
     <RootContext.Provider value={root}>
+      <div className="site-bg" aria-hidden="true" />
       <a href="#main" className="skip-link">Skip to content</a>
       <Header />
       <main id="main" tabIndex={-1}>{page === "home" ? <Home /> : project ? <ProjectPage project={project} /> : <NotFound />}</main>

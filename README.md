@@ -27,6 +27,7 @@ This key is meant to be public. Never put any other secret in this repository.
 | Project screenshot | Add it to `public/images/`, then set `image: "file-name.webp"` on the project |
 | CV | Upload it as `public/cv.pdf`; the download button appears by itself |
 | Certificates | Add an entry to `certifications` in `src/content.ts`, then upload its picture to `public/certificates/`, named after the entry's `id` (`.jpg`, `.png` or `.webp`) |
+| Background picture | Replace `public/images/background.webp`, keeping the name |
 | Portrait | Replace the `portrait-480`, `portrait-800` and `portrait-1088` files in `public/images/`, keeping the names |
 
 Remove any certificate number you don't want public before uploading.

@@ -51,7 +51,7 @@ async function buildCss() {
     minify: true,
     write: false,
     target: ["chrome111", "safari16.4", "firefox128"],
-    external: ["*.woff2"],
+    external: ["*.woff2", "*.webp"],
     bundle: true,
   });
   return result.outputFiles[0].text;
@@ -91,6 +91,7 @@ ${index ? `<link rel="canonical" href="${url}">` : '<meta name="robots" content=
 <link rel="apple-touch-icon" href="${base}apple-touch-icon.png">
 <link rel="preload" href="${base}fonts/adventor-bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="${base}fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="${base}images/background.webp" as="image" type="image/webp">
 <link rel="stylesheet" href="${base}${css}">
 <script type="module" src="${base}${js}"></script>
 ${page === "home" ? `<script type="application/ld+json">${json(jsonLd)}</script>` : ""}

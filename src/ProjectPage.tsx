@@ -21,7 +21,7 @@ export function ProjectPage({ project }: { project: Project }) {
   const { section, project: projectPath } = usePaths();
   const next = projects[(projects.indexOf(project) + 1) % projects.length] ?? project;
   return (
-    <article className="pt-16">
+    <article className="band pt-16">
       <div className="wrap py-8 sm:py-12">
         <a href={section("projects")} className="inline-flex items-center gap-2 py-2 text-ink-soft hover:text-white"><LuArrowLeft aria-hidden="true" size={18} /> All projects</a>
         <div className="mt-4"><StatusBadge status={project.status} /></div>
@@ -68,7 +68,7 @@ export function ProjectPage({ project }: { project: Project }) {
           </ul>
         </section>
       </div>
-      <a href={projectPath(next.slug)} className="contact-field group mt-8 block py-12 sm:py-16">
+      <a href={projectPath(next.slug)} className="contact-field group block py-12 sm:py-16">
         <span className="wrap block">
           <span className="block text-lg text-white/90">Next project</span>
           <span className="mt-1 block font-display text-[clamp(1.6rem,4vw,2.6rem)] leading-tight text-white decoration-2 underline-offset-8 group-hover:underline">{next.name}</span>

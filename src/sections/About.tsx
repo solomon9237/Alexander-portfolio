@@ -7,7 +7,7 @@ import { CV_FILE, hasCv } from "../lib/site";
 export function About() {
   const { file } = usePaths();
   return (
-    <section id="about" className="section bg-raised-soft">
+    <section id="about" className="section band">
       <div className="wrap grid gap-10 nav:grid-cols-[1.25fr_1fr] nav:gap-20">
         <div className="reveal">
           <h2 className="h2">About me</h2>

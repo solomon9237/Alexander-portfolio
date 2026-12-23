@@ -37,7 +37,7 @@ function Year() {
 export function Footer() {
   const { section } = usePaths();
   return (
-    <footer className="bg-deep pt-16 pb-24 sm:pb-12">
+    <footer className="bg-deep/80 pt-16 pb-24 sm:pb-12">
       <div className="wrap grid gap-10 md:grid-cols-[1.3fr_1fr]">
         <div>
           <p className="font-display text-2xl text-ink">{person.name}</p>

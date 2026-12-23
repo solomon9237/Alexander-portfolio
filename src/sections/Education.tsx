@@ -2,7 +2,7 @@ import { education } from "../content";
 
 export function Education() {
   return (
-    <section id="education" className="section">
+    <section id="education" className="section band-soft">
       <div className="wrap grid gap-10 nav:grid-cols-2 nav:gap-20">
         <div className="reveal">
           <h2 className="h2">Education</h2>

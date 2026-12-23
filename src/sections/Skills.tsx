@@ -47,7 +47,7 @@ function useLoadingBars() {
 export function Skills() {
   const grid = useLoadingBars();
   return (
-    <section id="skills" className="section">
+    <section id="skills" className="section band-soft">
       <div className="wrap">
         <h2 className="h2 reveal">Skills</h2>
         <p className="lead reveal">What I work with today and what I’m still learning, across code, security and design.</p>

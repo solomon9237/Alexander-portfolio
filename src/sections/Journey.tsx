@@ -2,7 +2,7 @@ import { journey } from "../content";
 
 export function Journey() {
   return (
-    <section id="journey" className="section">
+    <section id="journey" className="section band-soft">
       <div className="wrap">
         <h2 className="h2 reveal">My Journey in Technology</h2>
         <p className="lead reveal">I’m early in my career and growing steadily. These are the areas I keep developing.</p>

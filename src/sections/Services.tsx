@@ -3,7 +3,7 @@ import { services } from "../content";
 
 export function Services({ onChoose }: { onChoose: (title: string) => void }) {
   return (
-    <section id="services" className="section bg-raised-soft">
+    <section id="services" className="section band">
       <div className="wrap">
         <h2 className="h2 reveal">Services</h2>
         <p className="lead reveal">Work I take on or am developing professionally. Choose one to start a message about it.</p>

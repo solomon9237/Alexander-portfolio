@@ -6,7 +6,7 @@ import { findImage } from "../lib/site";
 export function Certifications() {
   const { file } = usePaths();
   return (
-    <section id="certifications" className="section pt-0">
+    <section id="certifications" className="section band-soft pt-0">
       <div className="wrap">
         <h2 className="h2 reveal">Certifications</h2>
         <ul className="mt-8 grid gap-4 md:grid-cols-2 nav:grid-cols-3">

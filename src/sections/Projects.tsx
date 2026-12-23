@@ -6,7 +6,7 @@ import { usePaths } from "../lib/root";
 export function Projects() {
   const { project: projectPath } = usePaths();
   return (
-    <section id="projects" className="section bg-raised-soft">
+    <section id="projects" className="section band">
       <div className="wrap">
         <h2 className="h2 reveal">Featured projects</h2>
         <p className="lead reveal">Each project is labelled with where it really stands. The pictures are illustrations of the ideas, not screenshots.</p>
